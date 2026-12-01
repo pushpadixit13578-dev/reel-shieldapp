@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ReelShield</string>
+    <string name="accessibility_service_label">ReelShield Reels Blocker</string>
+    <string name="accessibility_service_description">Detects and blocks short-form Reels and Shorts inside selected apps without blocking messages or regular feeds.</string>
+</resources>
