@@ -8,6 +8,10 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ReelShield-Android-Project (5)
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -30,4 +34,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ReelShield-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: ReelShield-Android-Project (5)/app/build/outputs/apk/debug/app-debug.apk
